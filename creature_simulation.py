@@ -30,6 +30,7 @@ class FlyingCreature(Creature):
     
     def fly_to(self, new_altitude):
         self.altitude = new_altitude
+        print(f"{self.name} flies to altitude {self.altitude} meters.")
     
     def attack(self, target):
         if not self.is_alive():
@@ -39,6 +40,7 @@ class FlyingCreature(Creature):
         print(f"{self.name} swoops down from altitude {self.altitude}!")
         print(f"{self.name} performs an aerial attack on {target.name} for {self.attack_power} damage!")
         target.hp -= self.attack_power
+        print(f"{target.name} HP is now {target.hp}")
 
 
 if __name__ == "__main__":
